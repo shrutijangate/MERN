@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang = "en">
+    <head>
+        <meta charset ="UTF-8"/>
+        <meta name = "viewport" content ="width=device-width,initial scale=1.0"/>
+        <title>document</title>
+    </head>
+    <body>
+        <h1 id = "myh1">welcome</h1>
+        <h2></h2>
+        <button onclick = "saywelcome()">say welcome</button>
+        <button onlick=""towhere()">say welcome</button>
+
+        <script>
+            function saywelcome(){
+                console.log('btn clicked')
+
+                const h1 = documnet.getElementByID("myh1")
+                h1.innerText = "welcome dkte"
+            }
+
+            function toWhere(){
+                const h2_arr=documnet.getElementsByTagName("h2")
+                h2_arr[0].innerText="in pune"
+            }
+        </script>
+    </body>
+</html>
