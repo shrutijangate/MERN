@@ -5,6 +5,13 @@ const jwt = require('jsonwebtoken')
 require('dotenv').config()
 const{success,error} = require('./util')
 
+
+router.get("/", async(req,res)=>{
+    const sql = "select * from users"
+    const[rows] = await db.execute(sql)
+    res.json(success(rows))
+})
+
 router.post("/signin", async(req,res)=>{
     const{ email,password} = req.body
     const sql = "select * from users where email = ?"
